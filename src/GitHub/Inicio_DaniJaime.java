@@ -1,0 +1,9 @@
+package GitHub;
+
+public class Inicio_DaniJaime {
+
+	public static void main(String[] args) {
+		System.out.println("Hola mundo.");
+	}
+
+}
